@@ -10,13 +10,13 @@ Script em Python que monitora CPU, memória, disco e processos, disparando alert
 
 ## Como usar
 \```bash
-# Verificação única
+## Verificação única
 python3 monitor_recursos.py --once
 
-# Monitoramento contínuo (a cada 30s)
+## Monitoramento contínuo (a cada 30s)
 python3 monitor_recursos.py -i 30
 
-# Com limites personalizados
+## Com limites personalizados
 python3 monitor_recursos.py --once --cpu 50 --mem 70 --disk 85
 \```
 
@@ -28,4 +28,4 @@ python3 monitor_recursos.py --once --cpu 50 --mem 70 --disk 85
    ⚠️ CPU: 94% (limite: 80%)
    ⚠️ MEMÓRIA: 87% (limite: 80%)
 \```
-
+<img src="printterminal.png" alt="Description" width="600"/>
